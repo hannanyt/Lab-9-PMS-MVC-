@@ -1,0 +1,12 @@
+# Build output (created automatically when you run the project)
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Other
+*.log
